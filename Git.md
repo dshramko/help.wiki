@@ -1,11 +1,11 @@
-_git checkout_ --force          -  
-git clean -fd -n              - remove untracked files  
+_git checkout --force_          -  
+_git clean -fd -n_              - remove untracked files  
 
-git checkout -b modify-readme - make new branch  
-git branch                    - look all branches  
-git add -A                    - add all files  
-git commit -m "message"       - commit  
-git checkout master           - move to master branch  
-git git merge modify-readme   - merge modify-readme with master branch  
-git branch -d modify-readme   - delete branch modify-readme  
-git push  
+_git checkout -b modify-readme_ - make new branch  
+_git branch_                    - look all branches  
+_git add -A_                    - add all files  
+_git commit -m "message"_       - commit  
+_git checkout master_           - move to master branch  
+_git git merge modify-readme_   - merge modify-readme with master branch  
+_git branch -d modify-readme_   - delete branch modify-readme  
+_git push_  

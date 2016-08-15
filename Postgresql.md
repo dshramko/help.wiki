@@ -8,6 +8,12 @@ postgres=# CREATE database dbname
 postgres=# GRANT ALL PRIVILEGES ON DATABASE "dbname" to username;  
 postgres=# \q  
 
+**_create user and database (MacOS)_**  
+
+createuser -P username  
+createdb dbname  
+psql dbname  
+grant all privileges on database "dbname" to "username";  
 
 **_usefull commands_**  
 

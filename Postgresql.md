@@ -7,3 +7,12 @@ postgres=# CREATE USER "username" WITH PASSWORD "password";
 postgres=# CREATE database dbname  
 postgres=# GRANT ALL PRIVILEGES ON DATABASE "dbname" to username;  
 postgres=# \q  
+
+
+**_usefull commands_**  
+
+\l – list databases
+\du - list users
+\di - indexes
+\dt - tables
+\?  - help

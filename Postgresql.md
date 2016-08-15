@@ -12,6 +12,7 @@ postgres=# \q
 **_usefull commands_**  
 
 \l – list databases  
+\connect dbname - connect to database  
 \du - list users  
 \di - indexes  
 \dt - tables  

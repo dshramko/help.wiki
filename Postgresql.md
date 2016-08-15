@@ -11,8 +11,8 @@ postgres=# \q
 
 **_usefull commands_**  
 
-\l – list databases
-\du - list users
-\di - indexes
-\dt - tables
-\?  - help
+\l – list databases  
+\du - list users  
+\di - indexes  
+\dt - tables  
+\?  - help  

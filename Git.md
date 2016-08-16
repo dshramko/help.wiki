@@ -2,7 +2,7 @@ _git checkout --force_          -
 _git clean -fd -n_              - remove untracked files  
 
 _git checkout -b modify-readme_ - make new branch  
-_git branch_                    - look all branches
+_git branch_                    - look all branches  
 _git branch -m newname_         - rename branch  
 _git add -A_                    - add all files  
 _git commit -m "message"_       - commit  

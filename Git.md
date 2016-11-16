@@ -1,4 +1,4 @@
-_git checkout --force_          -  
+_git checkout -f_          - remove local changes  
 _git clean -fd -n_              - remove untracked files  
 
 _git checkout -b modify-readme_ - make new branch  

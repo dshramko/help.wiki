@@ -12,7 +12,7 @@ postgres=# \q
 
 **_create user and database (MacOS)_**  
 
-psql -U postges
+psql -U postges  
 createuser -P username  
 createdb dbname  
 psql dbname  

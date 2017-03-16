@@ -28,3 +28,5 @@ grant all privileges on database "dbname" to "username";
 \dt - tables  
 \d tablename describe table - describe table(view, index, sequence)  
 \?  - help  
+ALTER USER "user_name" WITH PASSWORD 'new_password';  
+

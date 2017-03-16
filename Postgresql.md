@@ -26,4 +26,5 @@ grant all privileges on database "dbname" to "username";
 \du - list users  
 \di - indexes  
 \dt - tables  
+\d tablename describe table - describe table(view, index, sequence)  
 \?  - help  

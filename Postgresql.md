@@ -5,7 +5,8 @@
 $ sudo -u postgres psql  
 postgres=# CREATE USER "username" WITH PASSWORD "password";  
 postgres=# CREATE database dbname;  
-postgres=# GRANT ALL PRIVILEGES ON DATABASE "dbname" to username;  
+postgres=# GRANT ALL PRIVILEGES ON DATABASE "dbname" to username; 
+postgres=# ALTER ROLE somerole CREATEROLE CREATEDB REPLICATION SUPERUSER; 
 postgres=# ALTER database dbname OWNER TO username;  
 postgres=# ALTER USER username CREATEDB(SUPERUSER);    
 postgres=# \q  

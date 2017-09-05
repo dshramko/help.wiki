@@ -11,6 +11,15 @@ postgres=# ALTER database dbname OWNER TO username;
 postgres=# ALTER USER username CREATEDB(SUPERUSER);    
 postgres=# \q  
 
+
+--------
+  
+sudo su - postgres  
+createuser --pwprompt deploy  
+createdb -O deploy my_app_name_production # change "my_app_name" to your app's name which we'll also use later  on  
+exit  
+--------  
+
 **_create user and database (MacOS)_**  
 
 psql -U postges  
